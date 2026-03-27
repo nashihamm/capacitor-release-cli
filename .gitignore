@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Testing
+coverage/
+.nyc_output/
+
+# Build
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Misc
+.env
+.env.local
+
+# Internal documentation (not for GitHub)
+ARCHITECTURE.md
+BEFORE-AFTER.md
+DOCS-INDEX.md
+PRE-PUBLISH-CHECKLIST.md
+FILES-TO-PUBLISH.md
+PUBLISH-GUIDE.md

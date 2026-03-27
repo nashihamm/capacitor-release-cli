@@ -1,0 +1,50 @@
+{
+  "name": "@nashihamm/capacitor-release-cli",
+  "version": "1.0.0",
+  "description": "CLI tool to automate mobile app releases for React Native and Capacitor projects",
+  "main": "src/index.js",
+  "bin": {
+    "cap-release": "bin/cap-release.js"
+  },
+  "scripts": {
+    "test": "echo \"No tests yet\"",
+    "prepare": "chmod +x bin/*.js"
+  },
+  "keywords": [
+    "capacitor",
+    "mobile",
+    "automation",
+    "release",
+    "android",
+    "ios",
+    "react-native",
+    "cli",
+    "build",
+    "deployment"
+  ],
+  "author": "Nashih Amin <nashihamm@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nashihamm/capacitor-release-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nashihamm/capacitor-release-cli/issues"
+  },
+  "homepage": "https://github.com/nashihamm/capacitor-release-cli#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "templates/",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^9.0.0",
+    "inquirer": "^8.2.0"
+  }
+}

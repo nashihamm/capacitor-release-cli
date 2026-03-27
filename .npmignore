@@ -1,0 +1,25 @@
+# Development files
+test/
+.github/
+.vscode/
+.idea/
+
+# Documentation (keep only essential)
+docs/
+
+# Config files
+.eslintrc.js
+.prettierrc
+tsconfig.json
+
+# Git
+.git/
+.gitignore
+
+# CI/CD
+.travis.yml
+.gitlab-ci.yml
+
+# Misc
+*.log
+.DS_Store
